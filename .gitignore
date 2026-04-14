@@ -1,0 +1,4 @@
+*.deb
+images/
+existing.deb
+out/
